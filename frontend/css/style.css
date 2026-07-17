@@ -1,0 +1,107 @@
+body {
+    background-color: #f4f6f9;
+}
+
+/* Navbar */
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+/* Card */
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-header {
+    font-weight: 600;
+}
+
+/* Statistik Dashboard */
+
+.stat-card {
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Table */
+
+.table th {
+    background-color: #f8f9fa;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+/* Risk Badge */
+
+.badge {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+}
+
+/* Summary Box */
+
+#summaryBox {
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* Visitor Form */
+
+#visitorForm label {
+    font-weight: 600;
+}
+
+#visitorForm .form-control {
+    border-radius: 10px;
+}
+
+/* Success Result */
+
+#resultBox {
+    margin-top: 20px;
+}
+
+/* Upload Status */
+
+#uploadStatus {
+    margin-top: 10px;
+}
+
+/* Dashboard Header */
+
+.dashboard-title {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+
+.footer {
+    margin-top: 50px;
+    text-align: center;
+    color: gray;
+    font-size: 0.9rem;
+}
+/* Table Images */
+.table img {
+    border: 2px solid #ddd;
+}
+/* Center Table Content */
+.table td {
+    vertical-align: middle;
+}

@@ -1,0 +1,12 @@
+com\bagas\vigigate\controller\VisitorController.class
+com\bagas\vigigate\dto\SummaryResponse.class
+com\bagas\vigigate\controller\ReportController.class
+com\bagas\vigigate\repository\VisitorRepository.class
+com\bagas\vigigate\config\UploadConfig.class
+com\bagas\vigigate\service\ReportService.class
+com\bagas\vigigate\service\VisitorService.class
+com\bagas\vigigate\VigigateApplication.class
+com\bagas\vigigate\service\FileStorageService.class
+com\bagas\vigigate\service\RiskScoringService.class
+com\bagas\vigigate\entity\Visitor.class
+com\bagas\vigigate\config\CorsConfig.class
